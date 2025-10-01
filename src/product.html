@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="index.css"/>
+</head>
+
+<body>
+    <header>
+        <h2><strong> COMP3612 Assignment 1</strong></h2>
+        <nav>
+            <a href="index.html">Home</a> <a href="#">Shop</a> <a href="about.html">About</a> <a href="#">Contact</a> <a href="#">Cart (0)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="nav-path">
+            <p><a href="index.html">Home</a> > <a href="#">Sweater</a> > Merino Wool Cable Knit Sweater</p>
+        </section>
+        <section class="product-page-overview">
+            <section class="product-page-images">
+                <img src="../data/images/003-medium-front.png"/>
+                <div id="thumbnail">
+                    <img src="../data/images/003-thumb-back-angle.png"/><img src="../data/images/003-thumb-back.png"/><img src="../data/images/003-thumb-front-angle.png"/>
+                </div>
+            </section>
+            <div class="product-page-main">
+                <section class="product-page-info">
+                    <h2 class="title">Merino Wool Cable Knit Sweater</h2>
+                    <p class="rating">&#x2605 &#x2605 &#x2605 &#x2605 &#x2605 (4.8/5) - 127 reviews</p>
+                    <p class="price">$119.99</p>
+                    <p class="description">
+                        This luxurious cable knit sweater is made from 100% merino wool for 
+                        exceptional warmth and softness. The classic cable pattern adds timeless 
+                        texture and visual interest to this versatile piece. Natural temperature 
+                        regulation properties make it perfect for transitional seasons.
+                    </p>
+                </section>
+                <section class="product-page-ordering">
+                    <form method="post" action="https://www.randyconnolly.com/tests/process.php">
+                        <!-- https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/radio -->
+                        <fieldset class="product-size">
+                            <legend>Size:</legend>
+                            <input type="radio" id="xs" name="size" value="xs" checked/>
+                            <label for="xs">XS</label>
+                            <input type="radio" id="s" name="size" value="s"/>
+                            <label for="s">S</label>
+                            <input type="radio" id="m" name="size" value="m"/>
+                            <label for="m">M</label>
+                            <input type="radio" id="l" name="size" value="l"/>
+                            <label for="l">L</label>
+                            <input type="radio" id="xl" name="size" value="xl"/>
+                            <label for="xl">XL</label>
+                            <input type="radio" id="xxl" name="size" value="xxl"/>
+                            <label for="xxl">XXL</label>
+                        </fieldset>
+                        <fieldset class="product-color">
+                            <legend>Color:</legend>
+                            <input type="radio" id="tan" name="color" value="tan" checked/>
+                            <label for="tan"></label>
+                            <input type="radio" id="grey" name="color" value="grey"/>
+                            <label for="grey"></label>
+                            <input type="radio" id="blue" name="color" value="blue"/>
+                            <label for="blue"></label>
+                            <input type="radio" id="orange" name="color" value="orange"/>
+                            <label for="orange"></label>
+                        </fieldset>
+                        <div class="quantity">
+                            <label for="quantity">Quantity:</label>
+                            <input type="number" id="quantity" name="quantity" min="1" max="10" placeholder="1" value="1"><br>
+                        </div>
+                        <input type="submit" id="add-to-cart" name="add-to-cart" value="Add to Cart"/>
+                        <input type="submit" id="add-to-wishlist" name="add-to-wishlist" value="Add to Wishlist"/><br>
+                    </form>
+                </section>
+            </div>
+        </section>
+        <section class="product-page-details">
+            <div class="tab-selector">
+                <a id="current-tab" href="#">Description</a> <a href="#">Spefications</a> <a href="#">Care Instructions</a> 
+            </div>
+            
+            <h3>Product Details</h3>
+            <p class="description">
+                This luxurious cable knit sweater is made from 100% merino wool for 
+                exceptional warmth and softness. The classic cable pattern adds timeless 
+                texture and visual interest to this versatile piece. Natural temperature 
+                regulation properties make it perfect for transitional seasons.
+            </p>
+            <h4>Key Features:</h4>
+
+            <table>
+                <tr>
+                    <th>Material</th> 
+                    <td>100% premium merino wool</td>
+                </tr>
+                <tr>
+                    <th>Style</th>
+                    <td>Classic cable knit pattern</td>
+                </tr>
+                <tr>
+                    <th>Closures</th> 
+                    <td>Ribbed cuffs and hem</td>
+                </tr>
+                <tr>
+                    <th>Care</th> 
+                    <td>Dry clean recommended</td>
+                </tr>
+            </table>
+        </section>
+        <section class="product-page-reviews">
+            <h3>Customer Reviews</h3>
+            <ul>
+                <li>
+                    <div>
+                        <p class="reviewer">Maria C.</p>
+                        <p class="rating">&#x2605 &#x2605 &#x2605 &#x2605 &#x2605</p>
+                        <p class="date">2024-08-18</p>
+                    </div>
+                    <p class="comment">Absolutely stunning sweater! The merino wool is incredibly soft and the cable knit detail is beautiful. Worth the investment.</p>
+                </li>
+                <li>
+                    <div>
+                        <p class="reviewer">Robert H.</p>
+                        <p class="rating">&#x2605 &#x2605 &#x2605 &#x2605 &#x2606</p>
+                        <p class="date">2024-08-12</p>
+                    </div>
+                    <p class="comment">Bought this for our lead software engineer and she loves it. High quality construction and the wool feels luxurious. Fits true to size.</p>
+                </li>
+                <li>
+                    <div>
+                        <p class="reviewer">Nina F.</p>
+                        <p class="rating">&#x2605 &#x2605 &#x2605 &#x2605 &#x2606</p>
+                        <p class="date">2024-07-25</p>
+                    </div>
+                    <p class="comment">Beautiful sweater but requires dry cleaning which is inconvenient. The quality is excellent though and it's very warm.</p>
+                </li>
+            </ul>
+
+        </section>
+    </main>
+
+    <footer>
+        <section class="quick-link">
+            <section class="links customer-service">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                </ul>
+            </section>
+            <section class="links company">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </section>
+            <section class="links connect">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </section>
+        </section>
+        <hr>
+        <p id="copyright">Copyright &copy; 20xx...</p>
+    </footer>
+</body>
+
+</html>
