@@ -2,6 +2,7 @@
     --header-size: 30px;
     --primary-dark-blue: #2c3e50;
     --off-white: #f8f9fa;
+    --light-grey: #ECF0F1;
     --button-blue: #3A6BA5;
     --button-blue-highlight: #437CBF;
     --button-grey: #95A5A6;
@@ -67,7 +68,7 @@ header nav a#selected{
     justify-content: center;
     align-items: center;
     width: 150px;
-    height: 50px;
+    height: 60px;
 
     background-color: var(--button-blue);
     border-radius: 10px;
@@ -89,7 +90,7 @@ header nav a#selected{
     align-items: center;
     justify-content: center;
 
-    height: 350px;
+    height: 360px;
     width: 100%;
 
     background-image: url("../data/images/closet.jpg");
@@ -116,7 +117,7 @@ header nav a#selected{
 /* Featured items */
 
 .featured-items {
-    padding-top: 50px;
+    margin-top: 60px;
     text-align: center;
 }
 
@@ -139,22 +140,15 @@ header nav a#selected{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    /*
-    display: inline-block; 
-    */
-    margin: 50px; 
+
+    margin: 60px 30px; 
     padding: 20px;
 
     border: 1px solid darkgray;
 }
 
 .featured-items .button{
-    /* align buttons */
-    
-    /*width: 150px;
-    margin: 10px auto;*/
     margin: 10px;
-
 }
 
 .featured-items .price {
@@ -176,7 +170,8 @@ header nav a#selected{
     align-items: center;
     justify-content: center;
 
-    min-height: 350px;
+    min-height: 360px;
+    width: 100%;
 
     background-color: #f8f9fa;
 
@@ -248,6 +243,7 @@ main {
     flex-direction: column;
     align-items: center;
 }
+
 .nav-path {
     display: flex;
     flex-direction: row;
@@ -563,10 +559,223 @@ input#add-to-wishlist:hover {
     margin: 20px 0px;
     color: var(--lighter-text);
 }
+/* ---------------------------------------------------------------------------- */
+
+.about-page-topper {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    width: 100%;
+    height: 150px;
+    background-color: var(--light-grey);
+
+}
+
+.about-page-topper h2 {
+    margin: 30px;
+    color: var(--primary-dark-blue);
+    font-size: var(--header-size);
+}
+
+.about-our-story {
+    display: flex;
+    align-items: start;
+    justify-content: space-evenly;
+    flex-direction: column;
+    width: 60%;
+
+
+    > * {
+        margin:30px 0px;
+    }
+
+    figure {
+        border: 1px solid black;
+        background-color: var(--off-white);
+        background-image: url("../our-story.jpg");
+        height: 360px;
+        width: 100%;
+    }
+}
 
 
 
+.about-our-values {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    width: 100%;
+    background-color: var(--off-white);
+}
 
+.about-our-values h3 {
+    margin: 60px 0 0 0; 
+    color: var(--primary-dark-blue);
+    font-weight: bold;
+}
+.about-our-values ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 100%;
+}
+
+.about-our-values li {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    background-color: white;
+    height: 240px;
+    width: 240px;
+
+    padding: 20px;
+    margin: 60px 30px; 
+    
+    text-align: center;
+
+    border: 1px solid darkgray;
+}
+
+.about-our-values li .circle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+
+    border-radius: 100%;
+    background-color: var(--button-blue);
+
+    color: white;
+    font-size: 1.8em;
+    font-weight: bold;
+
+}
+
+.about-our-values li .title {
+    color: var(--primary-dark-blue);
+    font-weight: bold;
+}
+
+.about-our-values li .text {
+    color: var(--lighter-text);
+}
+
+/* Meet our team */
+
+.about-meet-our-team {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.about-meet-our-team p {
+    width: 40%;
+    text-align: center;
+    background-color: #3A6BA5;
+}
+
+.about-meet-our-team ul{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.about-meet-our-team li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 20%;
+    padding: 20px;
+
+    text-align: center;
+
+    border: 1px solid black;
+
+    > *{
+        margin: 10px;
+    }
+}
+
+.about-meet-our-team li .circle {
+    background-color: var(--off-white);
+ width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 1px solid black;
+
+}
+
+.about-meet-our-team li .circle img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+/* Our journey */
+.about-our-journey {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    background-color: var(--off-white);
+}
+
+.about-our-journey h3 {
+    color: var(--primary-dark-blue);
+    font-weight: bold;
+}
+
+.about-our-journey ul {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    width: 40%;
+}
+
+.about-our-journey li {
+
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    
+    margin-bottom: 30px;
+    padding-left: 30px;
+    list-style-type:none;
+    border-left: 4px solid var(--button-blue);
+    position: relative;
+
+}
+
+.about-our-journey li::before {
+
+    content: "•";
+    position: absolute;
+    font-size: 3em;
+    left: -10px;
+    top: -30px;
+    /* Or use margin-left: 10px if you want less overlap */
+
+
+    color: var(--button-blue);
+    
+}
+
+.about-our-journey li .date {
+    color: var(--primary-dark-blue);
+    margin-bottom: 15px;
+    font-weight: bold;
+}
 /* ---------------------------------------------------------------------------- */
 header a:hover, footer a:hover{
     text-decoration: underline;
