@@ -3,15 +3,18 @@
     --primary-dark-blue: #2c3e50;
     --off-white: #f8f9fa;
     --light-grey: #ECF0F1;
-    --button-blue: #3A6BA5;
+
     --button-blue-highlight: #437CBF;
+    --bright-blue: #3498DB;
     --button-grey: #95A5A6;
-    --button-grey-highlight: #9cacad;
+    --button-grey-highlight: darkgray;
     --review-yellow: #f4a322;
     --lighter-text: #262626;
+
+    --small-text-opacity: 0.80;
 }
 
-body, section, header, fieldset, div, p, h1, h2, h3, ul, li, table, tr, th, td {
+body, section, figure, header, fieldset, div, p, h1, h2, h3, ul, li, table, tr, th, td {
     border: 0px;
     margin: 0;
     padding: 0;
@@ -30,12 +33,14 @@ body {
     font-family: "Roboto", sans-serif;
 }
 
+p {
+    line-height: 1.5;
+}
 /* ---------------------------------------------------------------------------- */
 
 /* header */ /*https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content*/
 
 header {
-    
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -54,23 +59,22 @@ header nav a {
     text-decoration: none;
 }
 
-
 header nav a#selected{
     border-radius: 10px;
     box-shadow: 2px 2px 2px rgba(47,59,64,0.35);
-    background-color: color-mix(in srgb, var(--primary-dark-blue), white 20%);
+    background-color: color-mix(in srgb, var(--primary-dark-blue), white 5%);
 }
 
 /* Blue button */
 
-.blue-button a{ /*Sign up*/
+.blue-button a{
     display: flex;
     justify-content: center;
     align-items: center;
     width: 150px;
     height: 60px;
 
-    background-color: var(--button-blue);
+    background-color: var(--bright-blue);
     border-radius: 10px;
     box-shadow: 2px 2px 2px rgba(47,59,64,0.35);
     color: white;
@@ -106,12 +110,15 @@ header nav a#selected{
 
 .hero h2 {
     margin: 30px;
+    font-weight: bold;
     color: var(--primary-dark-blue);
     font-size: var(--header-size);
 }
 
 .hero p {
-    color: var(--lighter-text);
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
 }
 
 /* Featured items */
@@ -122,6 +129,7 @@ header nav a#selected{
 }
 
 .featured-items h2 {
+    font-weight: bold;
     color: var(--primary-dark-blue);
     font-size: var(--header-size);
 }
@@ -132,7 +140,6 @@ header nav a#selected{
     flex-direction: row;
     align-items: center;
     justify-content: center;
-
 }
 
 .featured-items li {
@@ -168,26 +175,33 @@ header nav a#selected{
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
 
-    min-height: 360px;
     width: 100%;
 
     background-color: #f8f9fa;
-
     text-align: center;
 }
 
 .home-about h2 {
-    padding: 20px 25%;
+    width: 60%;
+    margin-top: 60px;
+
+    font-weight: bold;
     color: var(--primary-dark-blue);
     font-size: var(--header-size);
-    font-weight: 1000;
 }
 
 .home-about p {
-    padding: 20px 25%;
-    color: var(--lighter-text);
+    width: 60%;
+    margin-top: 30px;
+
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
+}
+
+.home-about :last-child {
+    margin-bottom: 60px;
 }
 
 /* Footer */
@@ -203,7 +217,7 @@ footer {
 }
 
 footer hr {
-    width: 90%;
+    width: 80%;
     opacity: .25;
 }
 
@@ -259,7 +273,7 @@ main {
 }
 
 .nav-path a {
-    color: var(--button-blue);
+    color: var(--bright-blue);
     text-decoration: none;
 }
 
@@ -285,7 +299,6 @@ main {
     align-items: end;
 
     margin-right: 50px;
-
 }
 
 .product-page-overview .product-page-images #thumbnail img {
@@ -297,7 +310,6 @@ main {
     flex-direction: column;
 
     margin-left: 50px;
-
 }
 
 .product-page-overview .product-page-info .title {
@@ -321,7 +333,9 @@ main {
 
 .product-page-overview .product-page-info .description {
     margin-top: 10px;
-    color: var(--lighter-text);
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
 }
 
 /* Ordering */
@@ -418,7 +432,7 @@ main {
     margin: 30px 10px 0px 0px;
 }
 
-input[type="submit"] { /*Sign up*/
+input[type="submit"] {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -433,7 +447,7 @@ input[type="submit"] { /*Sign up*/
 }
 
 input#add-to-cart {
-    background-color: var(--button-blue);
+    background-color: var(--bright-blue);
 }
 
 input#add-to-cart:hover {
@@ -469,6 +483,7 @@ input#add-to-wishlist:hover {
     display: inline-block;
     margin-top: 20px;
     padding: 20px 50px; 
+
     font-weight: bold;
     color: black;
     text-decoration: none;
@@ -480,10 +495,10 @@ input#add-to-wishlist:hover {
 }
 
 .product-page-details .tab-selector #current-tab{
-    border-bottom: 4px solid var(--button-blue);
+    border-bottom: 4px solid var(--bright-blue);
     border-radius: 2px;
     
-    color: var(--button-blue);
+    color: var(--bright-blue);
 }
 
 .product-page-details .tab-selector #current-tab:hover{
@@ -497,7 +512,9 @@ input#add-to-wishlist:hover {
 
 .product-page-details .description {
     margin-top: 10px;
-    color: var(--lighter-text);
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
 }
 
 .product-page-details tr {
@@ -512,6 +529,7 @@ input#add-to-wishlist:hover {
     align-items: center;
     padding-left: 20px;
     width: 40%;
+
     background-color: var(--off-white);
 }
 
@@ -519,7 +537,13 @@ input#add-to-wishlist:hover {
     display: flex;
     align-items: center;
     padding-left: 20px;
+
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
+
 }
+
 
 /* Reviews */
 
@@ -538,70 +562,90 @@ input#add-to-wishlist:hover {
 .product-page-reviews div p{
     display: inline-block;
     margin-right: 20px;
-
 }
 
 .product-page-reviews p.reviewer {
     font-weight: bold;
 }
 
-
 .product-page-reviews p.rating {
     color: var(--review-yellow);
 }
 
 .product-page-reviews p.date {
+    font-size: medium;
     font-weight: light;
-    color: var(--lighter-text);
+    opacity: var(--small-text-opacity);
 }
 
 .product-page-reviews p.comment {
     margin: 20px 0px;
-    color: var(--lighter-text);
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
 }
+
 /* ---------------------------------------------------------------------------- */
 
 .about-page-topper {
     display: flex;
     align-items: center;
-    justify-content: center;
     flex-direction: column;
     width: 100%;
-    background-color: var(--light-grey);
 
+    background-color: var(--light-grey);
 }
 
 .about-page-topper p {
-    margin: 30px;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
 }
+
 .about-page-topper h2 {
-    margin: 30px;
-    color: var(--primary-dark-blue);
+    margin-top: 30px;
+
     font-size: var(--header-size);
+    font-weight: bold;
+    color: var(--primary-dark-blue);
 }
 
 .about-our-story {
     display: flex;
     align-items: start;
-    /* justify-content: space-evenly; */
     flex-direction: column;
     width: 60%;
 
 
     > * {
-        margin:30px 0px;
+        margin-top: 30px;
     }
 
     figure {
-        border: 1px solid black;
+        border: 1px solid lightgray;
         background-color: var(--off-white);
         background-image: url("../our-story.jpg");
-        height: 360px;
+        background-size: 100%;
+        height: 270px;
         width: 100%;
+
+        margin-bottom: 60px;
     }
 }
 
+.about-our-story h2 {
+    font-size: var(--header-size);
+    font-weight: bold;
+    color: black;
+}
 
+.about-our-story p {
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
+}
 
 .about-our-values {
     display: flex;
@@ -609,13 +653,16 @@ input#add-to-wishlist:hover {
     justify-content: space-evenly;
     flex-direction: column;
     width: 100%;
+
     background-color: var(--off-white);
 }
 
 .about-our-values h3 {
-    margin: 30px 0px; 
-    color: var(--primary-dark-blue);
+    margin-top: 30px;
+
+    font-size: large;
     font-weight: bold;
+    color: var(--primary-dark-blue);
 }
 .about-our-values ul {
     display: flex;
@@ -623,22 +670,26 @@ input#add-to-wishlist:hover {
     justify-content: center;
     flex-direction: row;
     width: 100%;
+
+    margin-top: 30px;
+    margin-bottom: 30px;
 }
 
 .about-our-values li {
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: start;
     flex-direction: column;
-    background-color: white;
-    height: 240px;
+
+    min-height: 270px;
     width: 240px;
 
     padding: 20px;
-    margin: 60px 30px; 
+    margin: 0px 30px; 
     
     text-align: center;
 
+    background-color: white;
     border: 1px solid darkgray;
 }
 
@@ -650,21 +701,25 @@ input#add-to-wishlist:hover {
     height: 60px;
 
     border-radius: 100%;
-    background-color: var(--button-blue);
+    background-color: var(--bright-blue);
 
-    color: white;
     font-size: 1.8em;
     font-weight: bold;
-
+    color: white;
 }
 
 .about-our-values li .title {
-    color: var(--primary-dark-blue);
+    margin-top: 10px;
+    font-size: large;
     font-weight: bold;
+    color: var(--primary-dark-blue);
 }
 
 .about-our-values li .text {
-    color: var(--lighter-text);
+    margin-top: 10px;
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
 }
 
 /* Meet our team */
@@ -674,17 +729,25 @@ input#add-to-wishlist:hover {
     align-items: center;
     justify-content: center;
     flex-direction: column;
+}
 
-    > * {
-        margin:30px 0px;
-    }
+.about-meet-our-team h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
 
+    font-size: large;
+    font-weight: bold;
+    color: black;
 }
 
 .about-meet-our-team .text {
     display: block;
-    width: 40%;
+    width: 50%;
     text-align: center;
+
+    font-size: medium;
+    font-weight: medium;
+    opacity: var(--small-text-opacity);
 }
 
 .about-meet-our-team ul{
@@ -692,6 +755,9 @@ input#add-to-wishlist:hover {
     align-items: start;
     justify-content: center;
     flex-direction: row;
+
+    margin-top: 30px;
+    margin-bottom: 30px;
 }
 
 .about-meet-our-team li{
@@ -699,21 +765,20 @@ input#add-to-wishlist:hover {
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    width: 17%;
+    width: 25%;
 
     text-align: center;
 
     > *{
-        margin: 10px;
+        margin: 10px 30px;
     }
 }
 
 .about-meet-our-team li .circle {
     background-color: var(--off-white);
-    width: 100px;
-    height: 100px;
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
-    border: 1px solid black;
 
 }
 
@@ -724,12 +789,22 @@ input#add-to-wishlist:hover {
 }
 
 .about-meet-our-team li .name{
-    color: var(--primary-dark-blue);
+    font-size: large;
     font-weight: bold;
+    color: var(--primary-dark-blue);
 }
 
 .about-meet-our-team li .position{
-    color: var(--button-grey);
+    font-size: medium;
+    font-weight: light;
+    color: var(--lighter-text);
+    opacity: 0.8;
+}
+
+.about-meet-our-team li .description {
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
 }
 
 /* Our journey */
@@ -740,16 +815,16 @@ input#add-to-wishlist:hover {
     flex-direction: column;
     width: 100%;
     background-color: var(--off-white);
-    padding: 30px 0px;
-
 }
 
 .about-our-journey h3 {
 
-    margin:0px 0px 30px 0px;
+    margin-top: 30px;
+    margin-bottom: 30px;
 
-    color: var(--primary-dark-blue);
+    font-size: large;
     font-weight: bold;
+    color: var(--primary-dark-blue);
 }
 
 .about-our-journey ul {
@@ -757,7 +832,7 @@ input#add-to-wishlist:hover {
     align-items: start;
     justify-content: center;
     flex-direction: column;
-    width: 40%;
+    width: 50%;
 }
 
 .about-our-journey li {
@@ -770,7 +845,7 @@ input#add-to-wishlist:hover {
     margin-bottom: 30px;
     padding-left: 30px;
     list-style-type:none;
-    border-left: 4px solid var(--button-blue);
+    border-left: 2px solid var(--bright-blue);
     position: relative;
 }
 
@@ -781,16 +856,26 @@ input#add-to-wishlist:hover {
     font-size: 3em;
     left: -10px;
     top: -30px;
-    color: var(--button-blue);
+    color: var(--bright-blue);
     
 }
 
 .about-our-journey li .date {
-    color: var(--primary-dark-blue);
-    margin-bottom: 15px;
+    margin-bottom: 10px;
+
+    font-size: medium;
     font-weight: bold;
+    color: var(--primary-dark-blue);
 }
+
+.about-our-journey li .description {
+    font-size: medium;
+    font-weight: normal;
+    opacity: var(--small-text-opacity);
+}
+
 /* ---------------------------------------------------------------------------- */
+
 header a:hover, footer a:hover{
     text-decoration: underline;
     color: lightblue;
